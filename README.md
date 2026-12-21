@@ -1,5 +1,3 @@
-# priyadarsani1618
-My GitHub profile README ......
 # Hi, I'm Priyadarsani Pradhan
 
 **B.Tech CSE & Technology @ NIST University (CGPA: 8.7/10)** · AI/ML & Deep Learning · Odisha, India
